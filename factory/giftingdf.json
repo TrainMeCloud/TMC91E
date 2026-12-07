@@ -1,0 +1,16 @@
+{
+	"name": "giftingdf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "8f2949c9-1491-4ec1-b109-03b2cebfa812",
+		"tenantId": "84f7be8f-885f-42a4-9fb0-8ccbfb34c077"
+	}
+}
